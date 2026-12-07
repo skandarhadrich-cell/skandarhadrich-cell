@@ -19,13 +19,10 @@ $ whoami --verbose
 
   operator      : skandarhadrich-cell
   callsign      : 0xmrerror
-  role          : malware analysis, reverse engineering, SOC automation
-  focus         : nested-VM sandboxes, eBPF hypervisor telemetry, ML for security
-  affiliation   : ENIT — ICT Engineering, Tunis
+  focus          : malware analysis, reverse engineering, Machine Learning, SOC automation
+  affiliation   : National Engineering School of Tunis — Cybersecurity & Cloud Engineering, Tunis
   ranking       : top 1% TryHackMe globally · 77th, HTB University CTF 2025
-  currently     : a 9-stage pipeline that detonates samples so you don't have to
-  seeking       : 6-month security internship from February 2027
-  status        : learning in public, permanently
+  seeking       : 6-month internship from February 2027
 
 $ _
 ```
@@ -36,10 +33,7 @@ $ _
 
 | | |
 |:--|:--|
-| **Building** | An end-to-end malware analysis pipeline — QEMU/KVM live detonation, host-side eBPF syscall tracing, Volatility3 VMI correlation, automated MITRE ATT&CK attribution |
 | **Publishing** | Write-ups and CTF notes at [0xmrerror.me](https://0xmrerror.me) — the dead ends included |
-| **Studying** | Detection engineering, adversarial ML, and the gap between a sample that runs and an alert that fires |
-| **Open to** | A 6-month security internship starting February 2027 — systems security, binary analysis, or AI security |
 
 ---
 
